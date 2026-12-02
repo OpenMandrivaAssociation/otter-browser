@@ -3,7 +3,7 @@ Name:		otter-browser
 Summary:	Web browser controlled by the user, not vice-versa
 License:	GPLv3
 Version:	1.0.03
-Release:	5
+Release:	6
 Group:		Networking/WWW 
 URL:		https://otter-browser.org/
 Source0:	https://github.com/OtterBrowser/otter-browser/archive/v%{version}/%{name}-%{version}.tar.gz
